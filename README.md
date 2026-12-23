@@ -48,7 +48,7 @@ cargo run --release
 Listens on `PORT` (default `8080`).
 
 The `drashyam` crate is pulled from GitHub as a git dependency
-(`kartik-pareek-ai/drashyam`, branch `main`).
+(`kartikkparik/drashyam`, branch `main`).
 
 ### Environment variables
 
