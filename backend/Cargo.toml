@@ -6,7 +6,7 @@ description = "Web streaming backend for DRASHYAM providers"
 license = "MIT OR Apache-2.0"
 
 [dependencies]
-drashyam = { git = "https://github.com/kartik-pareek-ai/drashyam", branch = "main" }
+drashyam = { git = "https://github.com/kartikkparik/drashyam", branch = "main" }
 axum = "0.8"
 aes-gcm = "0.10"
 base64 = "0.22"

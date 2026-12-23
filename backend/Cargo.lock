@@ -579,7 +579,7 @@ dependencies = [
 [[package]]
 name = "drashyam"
 version = "0.1.30"
-source = "git+https://github.com/kartik-pareek-ai/drashyam?branch=main#55cb8b83f3e0d11e61f0ddd2ed9918ae3952db2b"
+source = "git+https://github.com/kartikkparik/drashyam?branch=main#55cb8b83f3e0d11e61f0ddd2ed9918ae3952db2b"
 dependencies = [
  "base64 0.23.1",
  "crossterm",
